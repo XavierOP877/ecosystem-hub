@@ -92,7 +92,7 @@ What faster proving unlocks:
 
 - **Interactive privacy.** Proof generation fast enough to be imperceptible, instead of a progress bar.
 - **Larger circuits.** Multi-hop transfers and cross-protocol composition that are impractical at browser speeds.
-- **Affordable aggregation.** The recursion costs from the previous lesson drop from minutes to seconds, which is what makes batching operationally sane.
+- **Affordable aggregation.** The recursion costs from the recursive proofs lesson drop from minutes to seconds, which is what makes batching operationally sane.
 
 > **Warning:** Hardware acceleration helps the party generating the proof. It does nothing for on-chain verification cost, which is fixed by the pairing precompile, and it introduces a centralization question worth thinking about: if practical proving requires a GPU, users without one need a proving service, and a proving service sees the witness. That is the private data the whole system exists to protect.
 

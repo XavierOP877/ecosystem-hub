@@ -23,7 +23,7 @@ The outline below names several proof systems before the course defines them. Yo
 
 - **SNARK** - Succinct Non-interactive ARgument of Knowledge. A short proof, checkable quickly, with no back-and-forth between prover and verifier. **Groth16** and **PLONK** are both SNARKs.
 - **STARK** - Scalable Transparent ARgument of Knowledge. Same goal, built on hashes instead of elliptic curves, needing no trusted setup but producing much larger proofs.
-- **FHE** - Fully Homomorphic Encryption. Computing directly on encrypted data. Related to ZK, and covered in the final lesson.
+- **FHE** - Fully Homomorphic Encryption. Computing directly on encrypted data. Related to ZK, and covered in The Road Ahead.
 - **MPC** - Multi-Party Computation. Several parties jointly computing a result without revealing their individual inputs.
 
 ## Course Content
